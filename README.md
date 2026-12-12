@@ -2,7 +2,7 @@
 
 클라우드 엔지니어 김진우의 포트폴리오 사이트입니다.
 
-### → https://jinuuukim.github.io/portfolio/
+### → https://mellohn.cloud
 
 | 프로젝트 | 코드 |
 | --- | --- |
