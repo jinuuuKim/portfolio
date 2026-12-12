@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="김진우 포트폴리오">
+  <rect width="512" height="512" rx="112" fill="#d9481f"/>
+  <path d="M346 118 V300 A90 90 0 0 1 166 300"
+        fill="none" stroke="#fff" stroke-width="70" stroke-linecap="round"/>
+</svg>
