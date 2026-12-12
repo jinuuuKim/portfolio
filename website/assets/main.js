@@ -412,4 +412,12 @@
     Array.prototype.forEach.call(figs, function (el) { figIO.observe(el); });
   }
 
+  /* --- 10. 연도 자동 갱신 ------------------------------------------------- */
+  // data-year 가 붙은 곳(히어로 키커·푸터 ©)은 매년 손대지 않아도 되게.
+  var years = document.querySelectorAll('[data-year]');
+  if (years.length) {
+    var y = String(new Date().getFullYear());
+    Array.prototype.forEach.call(years, function (el) { el.textContent = y; });
+  }
+
 })();
