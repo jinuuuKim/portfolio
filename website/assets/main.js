@@ -420,4 +420,26 @@
     Array.prototype.forEach.call(years, function (el) { el.textContent = y; });
   }
 
+  /* --- 11. 테마 토글 ------------------------------------------------------
+     첫 방문은 라이트. 고른 값은 localStorage 에 남아 다음 방문·다른 페이지에도 이어진다.
+     최초 적용은 각 페이지 head 의 인라인 스크립트가 한다 — 여기서 하면 한 번 번쩍인다. */
+  (function () {
+    var btn = document.getElementById('themeBtn');
+    if (!btn) return;
+    var root = document.documentElement;
+    function sync() {
+      var dark = root.getAttribute('data-theme') === 'dark';
+      btn.setAttribute('aria-label', dark ? '밝은 테마로 전환' : '어두운 테마로 전환');
+      btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    sync();
+    btn.addEventListener('click', function () {
+      var dark = root.getAttribute('data-theme') === 'dark';
+      if (dark) root.removeAttribute('data-theme');
+      else root.setAttribute('data-theme', 'dark');
+      try { localStorage.setItem('theme', dark ? 'light' : 'dark'); } catch (e) {}
+      sync();
+    });
+  })();
+
 })();

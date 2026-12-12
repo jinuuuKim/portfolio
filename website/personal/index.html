@@ -13,6 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
+<script>/* 테마를 그리기 전에 적용한다 — 안 그러면 새로고침마다 흰 화면이 번쩍인다 */
+(function(){try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 <script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="../assets/tokens.css">
 <link rel="stylesheet" href="../assets/style.css">
@@ -30,6 +32,10 @@
       <a href="/cnapp/" class="opt p2">CNAPP-Agentic</a>
       <a href="/personal/" class="opt is-active" aria-current="page">Hybrid</a>
     </div>
+    <button class="theme-btn" id="themeBtn" type="button" title="테마 전환" aria-label="어두운 테마로 전환">
+      <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v1.6M12 20.4V22M4.6 4.6l1.1 1.1M18.3 18.3l1.1 1.1M2 12h1.6M20.4 12H22M4.6 19.4l1.1-1.1M18.3 5.7l1.1-1.1"/></svg>
+    </button>
   </div>
 </nav>
 

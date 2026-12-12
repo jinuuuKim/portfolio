@@ -240,8 +240,8 @@ p{ margin:0; } ul{ margin:0; padding:0; list-style:none; }
 }
 .pc-stats div{
   padding:13px 13px 12px; border-radius:6px;
-  background:color-mix(in srgb, var(--pc) 9%, #fff);
-  border:1px solid color-mix(in srgb, var(--pc) 24%, #fff);
+  background:color-mix(in srgb, var(--pc) 9%, var(--card));
+  border:1px solid color-mix(in srgb, var(--pc) 24%, var(--card));
 }
 @supports not (background: color-mix(in srgb, red 9%, #fff)){
   .pc-stats div{ background:var(--paper-2); border-color:var(--line); }
@@ -322,10 +322,10 @@ p{ margin:0; } ul{ margin:0; padding:0; list-style:none; }
 .certs em{ font-style:normal; display:block; font-size:12.5px; color:var(--ink-3); }
 /* 대표 자격은 띠로 표시 — 한눈에 걸린다 */
 .certs li.hi{
-  background:color-mix(in srgb, var(--c3) 10%, #fff);
+  background:color-mix(in srgb, var(--c3) 12%, var(--card));
   box-shadow:inset 3px 0 0 var(--c3); border-top-color:transparent;
 }
-.certs li.hi b{ color:#8a5c13; }
+.certs li.hi b{ color:var(--gold-ink); }
 
 .skills{ display:grid; grid-template-columns:repeat(auto-fit,minmax(238px,1fr)); gap:13px; align-items:start; }
 .sk-card{ background:var(--card); border:1px solid var(--line); border-radius:8px;
