@@ -190,6 +190,9 @@ p{ margin:0; } ul{ margin:0; padding:0; list-style:none; }
 .sec-head .tick{ flex:1; height:4px; border-radius:2px; background:currentColor; opacity:.16; }
 /* 한 줄로 떨어지도록 폭 제한을 풀고 줄바꿈을 막는다 */
 .sec-sub{ color:var(--ink-2); font-size:16px; margin-bottom:clamp(34px,5vh,58px); text-wrap:balance; }
+/* 부제를 걷어낸 섹션은 제목이 본문에 바로 붙어 빼곡해 보인다.
+   부제가 차지하던 만큼의 숨 쉴 공간을 본문 쪽에 되돌려 준다 — 01·02 동일 비율. */
+.sec-head + .grid3, .sec-head + .two{ margin-top:clamp(30px,4.5vh,54px); }
 
 /* ============================ 프로젝트 — 가로 3열 ============================ */
 .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(16px,1.8vw,26px); align-items:stretch; }
@@ -285,13 +288,15 @@ p{ margin:0; } ul{ margin:0; padding:0; list-style:none; }
 }
 .panel + .panel{ margin-top:16px; }
 
+/* 패널 제목 — 한글 라벨(경력·학력·자격증)을 모노 11.5px + 자간 .16em로 두니
+   글자가 흩어져 작고 흐리게 읽혔다. 본문 서체로 돌리고 키워 한눈에 걸리게 한다. */
 .bh{
-  font-family:var(--mono); font-size:11.5px; font-weight:700; letter-spacing:.16em;
-  text-transform:uppercase; color:var(--dot,var(--c1));
-  padding-bottom:11px; border-bottom:1px solid var(--line); margin-bottom:20px;
+  font-family:inherit; font-size:clamp(15.5px,1.55vw,17.5px); font-weight:700; letter-spacing:-.015em;
+  text-transform:none; color:var(--dot,var(--c1));
+  padding-bottom:12px; border-bottom:1px solid var(--line); margin-bottom:20px;
   display:flex; align-items:center; gap:9px;
 }
-.bh::before{ content:""; width:8px; height:8px; border-radius:2px; background:currentColor; }
+.bh::before{ content:""; width:9px; height:9px; border-radius:2px; background:currentColor; flex:none; }
 
 .tl{ position:relative; padding-left:20px; }
 .tl::before{ content:""; position:absolute; left:3px; top:8px; bottom:8px; width:1px; background:var(--line-2); }
