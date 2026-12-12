@@ -43,23 +43,23 @@
    🔑 값만 갈아끼운다. 마크업도, 아래 컴포넌트 CSS도 건드리지 않는다.
    ========================================================================== */
 :root[data-theme="dark"]{
-  --paper:    #161c26;
-  --paper-2:  #1b222e;
-  --card:     #1f2733;
-  --ink:      #e9eef6;
-  --ink-2:    #a7b3c4;
-  --ink-3:    #7a8698;
-  --line:     #2b3440;
-  --line-2:   #3b4654;
+  --paper:    #27394e;
+  --paper-2:  #2d4157;
+  --card:     #334963;
+  --ink:      #f0f5fb;
+  --ink-2:    #c0cfe0;
+  --ink-3:    #9aadc2;
+  --line:     #3f5673;
+  --line-2:   #506985;
 
   /* 어두운 바탕에서는 원래 3색이 탁하게 가라앉는다. 명도만 올리고 색상은 유지한다. */
-  --c1: #f2714a;
-  --c2: #3fb3a4;
-  --c3: #d9a441;
+  --c1: #ff8f6b;
+  --c2: #55cfbd;
+  --c3: #ecb95c;
 
-  --text:     #e9eef6;
-  --gold-ink: #f0c069;
-  --nav-bg:   rgba(20,26,35,.82);
+  --text:     #f0f5fb;
+  --gold-ink: #f3c877;
+  --nav-bg:   rgba(39,57,78,.82);
   color-scheme: dark;
 }
 
@@ -176,7 +176,7 @@ body.p3{ --accent:var(--c3); }
 :root[data-theme="dark"] .theme-btn .ic-moon{ display:none; }
 
 /* 밝은 배경으로 찍힌 스크린샷이 어두운 면 위에서 번쩍인다. 아주 살짝만 낮춘다. */
-:root[data-theme="dark"] .pc-shot img{ filter:brightness(.93); }
+:root[data-theme="dark"] .pc-shot img{ filter:brightness(.96); }
 
 
 /* ==========================================================================
